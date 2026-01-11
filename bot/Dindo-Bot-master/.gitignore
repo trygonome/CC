@@ -1,0 +1,11 @@
+# Custom
+*.*~
+logs/*
+icons/more/*
+dragodindes/*
+accounts.json
+settings.json
+
+# Python cache
+__pycache__/
+*.pyc
